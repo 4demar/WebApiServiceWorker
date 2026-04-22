@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/1 - Aplicacao/">
+    <Project Path="WebApiServiceWorker/WebApiServiceWorker.csproj" />
+  </Folder>
+  <Folder Name="/2 - WorkerService/">
+    <Project Path="WorkerService/WorkerService.csproj" Id="fa4246b7-c92c-4c78-b02b-9432c08ba2cc" />
+  </Folder>
+  <Folder Name="/3 - Service/">
+    <Project Path="Service/Service.csproj" />
+  </Folder>
+  <Folder Name="/4 - Dominio/">
+    <Project Path="Dominio/Dominio.csproj" />
+  </Folder>
+  <Folder Name="/5 - Infra/">
+    <Project Path="Infra.IoC/Infra.IoC.csproj" />
+  </Folder>
+</Solution>
